@@ -1,0 +1,2183 @@
+{
+  "nodes": [
+    {
+      "id": 0,
+      "name": "Bhopal",
+      "type": "plant",
+      "lat": 23.2599,
+      "lon": 77.4126
+    },
+    {
+      "id": 1,
+      "name": "Indore",
+      "type": "plant",
+      "lat": 22.7196,
+      "lon": 75.8577
+    },
+    {
+      "id": 2,
+      "name": "Mumbai",
+      "type": "plant",
+      "lat": 19.076,
+      "lon": 72.8777
+    },
+    {
+      "id": 3,
+      "name": "Pune",
+      "type": "plant",
+      "lat": 18.5204,
+      "lon": 73.8567
+    },
+    {
+      "id": 4,
+      "name": "Nagpur",
+      "type": "plant",
+      "lat": 21.1458,
+      "lon": 79.0882
+    },
+    {
+      "id": 5,
+      "name": "Delhi",
+      "type": "plant",
+      "lat": 28.7041,
+      "lon": 77.1025
+    },
+    {
+      "id": 6,
+      "name": "Jaipur",
+      "type": "plant",
+      "lat": 26.9124,
+      "lon": 75.7873
+    },
+    {
+      "id": 7,
+      "name": "Lucknow",
+      "type": "plant",
+      "lat": 26.8467,
+      "lon": 80.9462
+    },
+    {
+      "id": 8,
+      "name": "Kanpur",
+      "type": "plant",
+      "lat": 26.4499,
+      "lon": 80.3319
+    },
+    {
+      "id": 9,
+      "name": "Patna",
+      "type": "plant",
+      "lat": 25.5941,
+      "lon": 85.1376
+    },
+    {
+      "id": 10,
+      "name": "Kolkata",
+      "type": "plant",
+      "lat": 22.5726,
+      "lon": 88.3639
+    },
+    {
+      "id": 11,
+      "name": "Bhubaneswar",
+      "type": "plant",
+      "lat": 20.2961,
+      "lon": 85.8245
+    },
+    {
+      "id": 12,
+      "name": "Raipur",
+      "type": "distribution_center",
+      "lat": 21.2514,
+      "lon": 81.6296
+    },
+    {
+      "id": 13,
+      "name": "Ranchi",
+      "type": "distribution_center",
+      "lat": 23.3441,
+      "lon": 85.3096
+    },
+    {
+      "id": 14,
+      "name": "Ahmedabad",
+      "type": "distribution_center",
+      "lat": 23.0225,
+      "lon": 72.5714
+    },
+    {
+      "id": 15,
+      "name": "Surat",
+      "type": "distribution_center",
+      "lat": 21.1702,
+      "lon": 72.8311
+    },
+    {
+      "id": 16,
+      "name": "Vadodara",
+      "type": "distribution_center",
+      "lat": 22.3072,
+      "lon": 73.1812
+    },
+    {
+      "id": 17,
+      "name": "Hyderabad",
+      "type": "distribution_center",
+      "lat": 17.385,
+      "lon": 78.4867
+    },
+    {
+      "id": 18,
+      "name": "Bengaluru",
+      "type": "distribution_center",
+      "lat": 12.9716,
+      "lon": 77.5946
+    },
+    {
+      "id": 19,
+      "name": "Chennai",
+      "type": "distribution_center",
+      "lat": 13.0827,
+      "lon": 80.2707
+    },
+    {
+      "id": 20,
+      "name": "Coimbatore",
+      "type": "distribution_center",
+      "lat": 11.0168,
+      "lon": 76.9558
+    },
+    {
+      "id": 21,
+      "name": "Kochi",
+      "type": "distribution_center",
+      "lat": 9.9312,
+      "lon": 76.2673
+    },
+    {
+      "id": 22,
+      "name": "Visakhapatnam",
+      "type": "distribution_center",
+      "lat": 17.6868,
+      "lon": 83.2185
+    },
+    {
+      "id": 23,
+      "name": "Guwahati",
+      "type": "distribution_center",
+      "lat": 26.1445,
+      "lon": 91.7362
+    },
+    {
+      "id": 24,
+      "name": "Chandigarh",
+      "type": "distribution_center",
+      "lat": 30.7333,
+      "lon": 76.7794
+    },
+    {
+      "id": 25,
+      "name": "Ludhiana",
+      "type": "distribution_center",
+      "lat": 30.901,
+      "lon": 75.8573
+    },
+    {
+      "id": 26,
+      "name": "Agra",
+      "type": "distribution_center",
+      "lat": 27.1767,
+      "lon": 78.0081
+    },
+    {
+      "id": 27,
+      "name": "Varanasi",
+      "type": "distribution_center",
+      "lat": 25.3176,
+      "lon": 82.9739
+    },
+    {
+      "id": 28,
+      "name": "Nashik",
+      "type": "distribution_center",
+      "lat": 19.9975,
+      "lon": 73.7898
+    },
+    {
+      "id": 29,
+      "name": "Aurangabad",
+      "type": "distribution_center",
+      "lat": 19.8762,
+      "lon": 75.3433
+    },
+    {
+      "id": 30,
+      "name": "Jodhpur",
+      "type": "distribution_center",
+      "lat": 26.2389,
+      "lon": 73.0243
+    },
+    {
+      "id": 31,
+      "name": "Udaipur",
+      "type": "distribution_center",
+      "lat": 24.5854,
+      "lon": 73.7125
+    },
+    {
+      "id": 32,
+      "name": "Amritsar",
+      "type": "distribution_center",
+      "lat": 31.634,
+      "lon": 74.8723
+    },
+    {
+      "id": 33,
+      "name": "Dehradun",
+      "type": "distribution_center",
+      "lat": 30.3165,
+      "lon": 78.0322
+    },
+    {
+      "id": 34,
+      "name": "Shimla",
+      "type": "distribution_center",
+      "lat": 31.1048,
+      "lon": 77.1734
+    },
+    {
+      "id": 35,
+      "name": "Mysuru",
+      "type": "distribution_center",
+      "lat": 12.2958,
+      "lon": 76.6394
+    },
+    {
+      "id": 36,
+      "name": "Madurai",
+      "type": "distribution_center",
+      "lat": 9.9252,
+      "lon": 78.1198
+    },
+    {
+      "id": 37,
+      "name": "Trichy",
+      "type": "distribution_center",
+      "lat": 10.7905,
+      "lon": 78.7047
+    },
+    {
+      "id": 38,
+      "name": "Warangal",
+      "type": "distribution_center",
+      "lat": 17.9689,
+      "lon": 79.5941
+    },
+    {
+      "id": 39,
+      "name": "Gwalior",
+      "type": "distribution_center",
+      "lat": 26.2183,
+      "lon": 78.1828
+    },
+    {
+      "id": 40,
+      "name": "Jabalpur",
+      "type": "distribution_center",
+      "lat": 23.1815,
+      "lon": 79.9864
+    },
+    {
+      "id": 41,
+      "name": "Rourkela",
+      "type": "distribution_center",
+      "lat": 22.2604,
+      "lon": 84.8536
+    },
+    {
+      "id": 42,
+      "name": "Durgapur",
+      "type": "distribution_center",
+      "lat": 23.5204,
+      "lon": 87.3119
+    },
+    {
+      "id": 43,
+      "name": "Siliguri",
+      "type": "distribution_center",
+      "lat": 26.7271,
+      "lon": 88.3953
+    },
+    {
+      "id": 44,
+      "name": "Meerut",
+      "type": "distribution_center",
+      "lat": 28.9845,
+      "lon": 77.7064
+    },
+    {
+      "id": 45,
+      "name": "Jamshedpur",
+      "type": "distribution_center",
+      "lat": 22.8046,
+      "lon": 86.2029
+    },
+    {
+      "id": 46,
+      "name": "Bilaspur",
+      "type": "distribution_center",
+      "lat": 22.0797,
+      "lon": 82.1409
+    },
+    {
+      "id": 47,
+      "name": "Bikaner",
+      "type": "distribution_center",
+      "lat": 28.0229,
+      "lon": 73.3119
+    },
+    {
+      "id": 48,
+      "name": "Ajmer",
+      "type": "distribution_center",
+      "lat": 26.4499,
+      "lon": 74.6399
+    },
+    {
+      "id": 49,
+      "name": "Solapur",
+      "type": "distribution_center",
+      "lat": 17.6599,
+      "lon": 75.9064
+    }
+  ],
+  "edges": [
+    {
+      "source": 0,
+      "target": 1,
+      "distance_km": 170.12,
+      "traffic_cost": 0.87,
+      "weight": 148.01
+    },
+    {
+      "source": 1,
+      "target": 0,
+      "distance_km": 170.12,
+      "traffic_cost": 1.54,
+      "weight": 261.99
+    },
+    {
+      "source": 0,
+      "target": 40,
+      "distance_km": 263.15,
+      "traffic_cost": 1.4,
+      "weight": 368.41
+    },
+    {
+      "source": 40,
+      "target": 0,
+      "distance_km": 263.15,
+      "traffic_cost": 2.79,
+      "weight": 734.19
+    },
+    {
+      "source": 0,
+      "target": 4,
+      "distance_km": 291.57,
+      "traffic_cost": 2.63,
+      "weight": 766.83
+    },
+    {
+      "source": 4,
+      "target": 0,
+      "distance_km": 291.57,
+      "traffic_cost": 3.21,
+      "weight": 935.94
+    },
+    {
+      "source": 1,
+      "target": 16,
+      "distance_km": 278.73,
+      "traffic_cost": 2.39,
+      "weight": 666.15
+    },
+    {
+      "source": 16,
+      "target": 1,
+      "distance_km": 278.73,
+      "traffic_cost": 0.89,
+      "weight": 248.07
+    },
+    {
+      "source": 1,
+      "target": 31,
+      "distance_km": 301.29,
+      "traffic_cost": 1.05,
+      "weight": 316.36
+    },
+    {
+      "source": 31,
+      "target": 1,
+      "distance_km": 301.29,
+      "traffic_cost": 1.43,
+      "weight": 430.85
+    },
+    {
+      "source": 2,
+      "target": 3,
+      "distance_km": 120.15,
+      "traffic_cost": 2.32,
+      "weight": 278.75
+    },
+    {
+      "source": 3,
+      "target": 2,
+      "distance_km": 120.15,
+      "traffic_cost": 2.73,
+      "weight": 328.02
+    },
+    {
+      "source": 2,
+      "target": 28,
+      "distance_km": 140.12,
+      "traffic_cost": 2.69,
+      "weight": 376.94
+    },
+    {
+      "source": 28,
+      "target": 2,
+      "distance_km": 140.12,
+      "traffic_cost": 1.93,
+      "weight": 270.44
+    },
+    {
+      "source": 2,
+      "target": 15,
+      "distance_km": 232.92,
+      "traffic_cost": 2.01,
+      "weight": 468.16
+    },
+    {
+      "source": 15,
+      "target": 2,
+      "distance_km": 232.92,
+      "traffic_cost": 1.55,
+      "weight": 361.02
+    },
+    {
+      "source": 3,
+      "target": 28,
+      "distance_km": 164.4,
+      "traffic_cost": 2.85,
+      "weight": 468.53
+    },
+    {
+      "source": 28,
+      "target": 3,
+      "distance_km": 164.4,
+      "traffic_cost": 1.23,
+      "weight": 202.21
+    },
+    {
+      "source": 3,
+      "target": 29,
+      "distance_km": 217.02,
+      "traffic_cost": 1.94,
+      "weight": 421.01
+    },
+    {
+      "source": 29,
+      "target": 3,
+      "distance_km": 217.02,
+      "traffic_cost": 1.55,
+      "weight": 336.38
+    },
+    {
+      "source": 4,
+      "target": 40,
+      "distance_km": 244.53,
+      "traffic_cost": 3.38,
+      "weight": 826.5
+    },
+    {
+      "source": 40,
+      "target": 4,
+      "distance_km": 244.53,
+      "traffic_cost": 1.71,
+      "weight": 418.14
+    },
+    {
+      "source": 4,
+      "target": 12,
+      "distance_km": 263.73,
+      "traffic_cost": 1.05,
+      "weight": 276.91
+    },
+    {
+      "source": 12,
+      "target": 4,
+      "distance_km": 263.73,
+      "traffic_cost": 1.06,
+      "weight": 279.55
+    },
+    {
+      "source": 4,
+      "target": 46,
+      "distance_km": 332.22,
+      "traffic_cost": 3.09,
+      "weight": 1026.55
+    },
+    {
+      "source": 46,
+      "target": 4,
+      "distance_km": 332.22,
+      "traffic_cost": 2.43,
+      "weight": 807.29
+    },
+    {
+      "source": 5,
+      "target": 44,
+      "distance_km": 66.57,
+      "traffic_cost": 2.77,
+      "weight": 184.4
+    },
+    {
+      "source": 44,
+      "target": 5,
+      "distance_km": 66.57,
+      "traffic_cost": 2.25,
+      "weight": 149.79
+    },
+    {
+      "source": 5,
+      "target": 26,
+      "distance_km": 191.72,
+      "traffic_cost": 3.43,
+      "weight": 657.62
+    },
+    {
+      "source": 26,
+      "target": 5,
+      "distance_km": 191.72,
+      "traffic_cost": 1.82,
+      "weight": 348.94
+    },
+    {
+      "source": 5,
+      "target": 33,
+      "distance_km": 200.59,
+      "traffic_cost": 2.29,
+      "weight": 459.36
+    },
+    {
+      "source": 33,
+      "target": 5,
+      "distance_km": 200.59,
+      "traffic_cost": 3.04,
+      "weight": 609.81
+    },
+    {
+      "source": 6,
+      "target": 48,
+      "distance_km": 125.06,
+      "traffic_cost": 2.36,
+      "weight": 295.15
+    },
+    {
+      "source": 48,
+      "target": 6,
+      "distance_km": 125.06,
+      "traffic_cost": 2.7,
+      "weight": 337.67
+    },
+    {
+      "source": 6,
+      "target": 26,
+      "distance_km": 221.89,
+      "traffic_cost": 0.92,
+      "weight": 204.14
+    },
+    {
+      "source": 26,
+      "target": 6,
+      "distance_km": 221.89,
+      "traffic_cost": 1.42,
+      "weight": 315.09
+    },
+    {
+      "source": 6,
+      "target": 5,
+      "distance_km": 237.53,
+      "traffic_cost": 1.58,
+      "weight": 375.3
+    },
+    {
+      "source": 5,
+      "target": 6,
+      "distance_km": 237.53,
+      "traffic_cost": 1.02,
+      "weight": 242.28
+    },
+    {
+      "source": 6,
+      "target": 39,
+      "distance_km": 250.43,
+      "traffic_cost": 1.43,
+      "weight": 358.11
+    },
+    {
+      "source": 39,
+      "target": 6,
+      "distance_km": 250.43,
+      "traffic_cost": 1.07,
+      "weight": 267.96
+    },
+    {
+      "source": 6,
+      "target": 47,
+      "distance_km": 273.66,
+      "traffic_cost": 1.55,
+      "weight": 424.17
+    },
+    {
+      "source": 47,
+      "target": 6,
+      "distance_km": 273.66,
+      "traffic_cost": 2.52,
+      "weight": 689.61
+    },
+    {
+      "source": 7,
+      "target": 8,
+      "distance_km": 75.33,
+      "traffic_cost": 1.24,
+      "weight": 93.4
+    },
+    {
+      "source": 8,
+      "target": 7,
+      "distance_km": 75.33,
+      "traffic_cost": 1.76,
+      "weight": 132.57
+    },
+    {
+      "source": 7,
+      "target": 27,
+      "distance_km": 264.41,
+      "traffic_cost": 2.61,
+      "weight": 690.12
+    },
+    {
+      "source": 27,
+      "target": 7,
+      "distance_km": 264.41,
+      "traffic_cost": 2.69,
+      "weight": 711.27
+    },
+    {
+      "source": 7,
+      "target": 39,
+      "distance_km": 283.65,
+      "traffic_cost": 2.65,
+      "weight": 751.67
+    },
+    {
+      "source": 39,
+      "target": 7,
+      "distance_km": 283.65,
+      "traffic_cost": 0.99,
+      "weight": 280.81
+    },
+    {
+      "source": 7,
+      "target": 26,
+      "distance_km": 293.36,
+      "traffic_cost": 2.51,
+      "weight": 736.33
+    },
+    {
+      "source": 26,
+      "target": 7,
+      "distance_km": 293.36,
+      "traffic_cost": 2.24,
+      "weight": 657.13
+    },
+    {
+      "source": 7,
+      "target": 44,
+      "distance_km": 397.26,
+      "traffic_cost": 1.46,
+      "weight": 580.0
+    },
+    {
+      "source": 44,
+      "target": 7,
+      "distance_km": 397.26,
+      "traffic_cost": 2.05,
+      "weight": 814.38
+    },
+    {
+      "source": 8,
+      "target": 39,
+      "distance_km": 215.71,
+      "traffic_cost": 3.47,
+      "weight": 748.51
+    },
+    {
+      "source": 39,
+      "target": 8,
+      "distance_km": 215.71,
+      "traffic_cost": 2.53,
+      "weight": 545.74
+    },
+    {
+      "source": 8,
+      "target": 26,
+      "distance_km": 244.36,
+      "traffic_cost": 2.3,
+      "weight": 562.02
+    },
+    {
+      "source": 26,
+      "target": 8,
+      "distance_km": 244.36,
+      "traffic_cost": 2.65,
+      "weight": 647.55
+    },
+    {
+      "source": 8,
+      "target": 27,
+      "distance_km": 292.75,
+      "traffic_cost": 3.08,
+      "weight": 901.68
+    },
+    {
+      "source": 27,
+      "target": 8,
+      "distance_km": 292.75,
+      "traffic_cost": 2.9,
+      "weight": 848.98
+    },
+    {
+      "source": 8,
+      "target": 40,
+      "distance_km": 365.1,
+      "traffic_cost": 1.42,
+      "weight": 518.44
+    },
+    {
+      "source": 40,
+      "target": 8,
+      "distance_km": 365.1,
+      "traffic_cost": 0.89,
+      "weight": 324.94
+    },
+    {
+      "source": 9,
+      "target": 27,
+      "distance_km": 219.4,
+      "traffic_cost": 1.88,
+      "weight": 412.47
+    },
+    {
+      "source": 27,
+      "target": 9,
+      "distance_km": 219.4,
+      "traffic_cost": 0.98,
+      "weight": 215.01
+    },
+    {
+      "source": 9,
+      "target": 13,
+      "distance_km": 250.79,
+      "traffic_cost": 3.27,
+      "weight": 820.09
+    },
+    {
+      "source": 13,
+      "target": 9,
+      "distance_km": 250.79,
+      "traffic_cost": 2.33,
+      "weight": 584.35
+    },
+    {
+      "source": 9,
+      "target": 42,
+      "distance_km": 318.62,
+      "traffic_cost": 2.74,
+      "weight": 873.01
+    },
+    {
+      "source": 42,
+      "target": 9,
+      "distance_km": 318.62,
+      "traffic_cost": 1.37,
+      "weight": 436.51
+    },
+    {
+      "source": 9,
+      "target": 45,
+      "distance_km": 328.45,
+      "traffic_cost": 2.15,
+      "weight": 706.17
+    },
+    {
+      "source": 45,
+      "target": 9,
+      "distance_km": 328.45,
+      "traffic_cost": 3.19,
+      "weight": 1047.76
+    },
+    {
+      "source": 9,
+      "target": 43,
+      "distance_km": 348.67,
+      "traffic_cost": 2.54,
+      "weight": 885.62
+    },
+    {
+      "source": 43,
+      "target": 9,
+      "distance_km": 348.67,
+      "traffic_cost": 1.19,
+      "weight": 414.92
+    },
+    {
+      "source": 10,
+      "target": 42,
+      "distance_km": 150.64,
+      "traffic_cost": 1.47,
+      "weight": 221.44
+    },
+    {
+      "source": 42,
+      "target": 10,
+      "distance_km": 150.64,
+      "traffic_cost": 2.32,
+      "weight": 349.49
+    },
+    {
+      "source": 10,
+      "target": 45,
+      "distance_km": 223.19,
+      "traffic_cost": 1.51,
+      "weight": 337.02
+    },
+    {
+      "source": 45,
+      "target": 10,
+      "distance_km": 223.19,
+      "traffic_cost": 2.38,
+      "weight": 531.19
+    },
+    {
+      "source": 10,
+      "target": 13,
+      "distance_km": 324.27,
+      "traffic_cost": 3.22,
+      "weight": 1044.13
+    },
+    {
+      "source": 13,
+      "target": 10,
+      "distance_km": 324.27,
+      "traffic_cost": 1.88,
+      "weight": 609.62
+    },
+    {
+      "source": 10,
+      "target": 41,
+      "distance_km": 362.49,
+      "traffic_cost": 1.39,
+      "weight": 503.86
+    },
+    {
+      "source": 41,
+      "target": 10,
+      "distance_km": 362.49,
+      "traffic_cost": 3.49,
+      "weight": 1265.09
+    },
+    {
+      "source": 11,
+      "target": 41,
+      "distance_km": 240.47,
+      "traffic_cost": 1.05,
+      "weight": 252.49
+    },
+    {
+      "source": 41,
+      "target": 11,
+      "distance_km": 240.47,
+      "traffic_cost": 0.93,
+      "weight": 223.64
+    },
+    {
+      "source": 11,
+      "target": 45,
+      "distance_km": 281.66,
+      "traffic_cost": 1.1,
+      "weight": 309.83
+    },
+    {
+      "source": 45,
+      "target": 11,
+      "distance_km": 281.66,
+      "traffic_cost": 2.49,
+      "weight": 701.34
+    },
+    {
+      "source": 11,
+      "target": 13,
+      "distance_km": 343.06,
+      "traffic_cost": 2.94,
+      "weight": 1008.61
+    },
+    {
+      "source": 13,
+      "target": 11,
+      "distance_km": 343.06,
+      "traffic_cost": 1.94,
+      "weight": 665.54
+    },
+    {
+      "source": 11,
+      "target": 10,
+      "distance_km": 364.89,
+      "traffic_cost": 0.97,
+      "weight": 353.95
+    },
+    {
+      "source": 10,
+      "target": 11,
+      "distance_km": 364.89,
+      "traffic_cost": 1.83,
+      "weight": 667.75
+    },
+    {
+      "source": 11,
+      "target": 42,
+      "distance_km": 389.97,
+      "traffic_cost": 3.49,
+      "weight": 1361.0
+    },
+    {
+      "source": 42,
+      "target": 11,
+      "distance_km": 389.97,
+      "traffic_cost": 2.23,
+      "weight": 869.64
+    },
+    {
+      "source": 11,
+      "target": 22,
+      "distance_km": 399.05,
+      "traffic_cost": 3.42,
+      "weight": 1364.74
+    },
+    {
+      "source": 22,
+      "target": 11,
+      "distance_km": 399.05,
+      "traffic_cost": 3.12,
+      "weight": 1245.03
+    },
+    {
+      "source": 12,
+      "target": 46,
+      "distance_km": 106.18,
+      "traffic_cost": 2.64,
+      "weight": 280.32
+    },
+    {
+      "source": 46,
+      "target": 12,
+      "distance_km": 106.18,
+      "traffic_cost": 1.11,
+      "weight": 117.86
+    },
+    {
+      "source": 12,
+      "target": 40,
+      "distance_km": 273.26,
+      "traffic_cost": 3.19,
+      "weight": 871.68
+    },
+    {
+      "source": 40,
+      "target": 12,
+      "distance_km": 273.26,
+      "traffic_cost": 2.83,
+      "weight": 773.31
+    },
+    {
+      "source": 13,
+      "target": 45,
+      "distance_km": 109.31,
+      "traffic_cost": 1.1,
+      "weight": 120.25
+    },
+    {
+      "source": 45,
+      "target": 13,
+      "distance_km": 109.31,
+      "traffic_cost": 1.97,
+      "weight": 215.35
+    },
+    {
+      "source": 13,
+      "target": 41,
+      "distance_km": 129.25,
+      "traffic_cost": 2.03,
+      "weight": 262.38
+    },
+    {
+      "source": 41,
+      "target": 13,
+      "distance_km": 129.25,
+      "traffic_cost": 3.38,
+      "weight": 436.86
+    },
+    {
+      "source": 13,
+      "target": 42,
+      "distance_km": 205.22,
+      "traffic_cost": 3.16,
+      "weight": 648.5
+    },
+    {
+      "source": 42,
+      "target": 13,
+      "distance_km": 205.22,
+      "traffic_cost": 1.51,
+      "weight": 309.88
+    },
+    {
+      "source": 13,
+      "target": 27,
+      "distance_km": 322.72,
+      "traffic_cost": 2.15,
+      "weight": 693.85
+    },
+    {
+      "source": 27,
+      "target": 13,
+      "distance_km": 322.72,
+      "traffic_cost": 1.28,
+      "weight": 413.08
+    },
+    {
+      "source": 14,
+      "target": 16,
+      "distance_km": 101.2,
+      "traffic_cost": 3.15,
+      "weight": 318.78
+    },
+    {
+      "source": 16,
+      "target": 14,
+      "distance_km": 101.2,
+      "traffic_cost": 1.61,
+      "weight": 162.93
+    },
+    {
+      "source": 14,
+      "target": 15,
+      "distance_km": 207.7,
+      "traffic_cost": 2.53,
+      "weight": 525.47
+    },
+    {
+      "source": 15,
+      "target": 14,
+      "distance_km": 207.7,
+      "traffic_cost": 2.44,
+      "weight": 506.78
+    },
+    {
+      "source": 14,
+      "target": 31,
+      "distance_km": 208.99,
+      "traffic_cost": 1.21,
+      "weight": 252.88
+    },
+    {
+      "source": 31,
+      "target": 14,
+      "distance_km": 208.99,
+      "traffic_cost": 2.86,
+      "weight": 597.72
+    },
+    {
+      "source": 15,
+      "target": 16,
+      "distance_km": 131.5,
+      "traffic_cost": 2.42,
+      "weight": 318.23
+    },
+    {
+      "source": 16,
+      "target": 15,
+      "distance_km": 131.5,
+      "traffic_cost": 2.12,
+      "weight": 278.78
+    },
+    {
+      "source": 15,
+      "target": 28,
+      "distance_km": 164.2,
+      "traffic_cost": 1.1,
+      "weight": 180.62
+    },
+    {
+      "source": 28,
+      "target": 15,
+      "distance_km": 164.2,
+      "traffic_cost": 1.78,
+      "weight": 292.28
+    },
+    {
+      "source": 16,
+      "target": 31,
+      "distance_km": 259.06,
+      "traffic_cost": 1.45,
+      "weight": 375.63
+    },
+    {
+      "source": 31,
+      "target": 16,
+      "distance_km": 259.06,
+      "traffic_cost": 1.45,
+      "weight": 375.63
+    },
+    {
+      "source": 16,
+      "target": 28,
+      "distance_km": 264.47,
+      "traffic_cost": 2.33,
+      "weight": 616.21
+    },
+    {
+      "source": 28,
+      "target": 16,
+      "distance_km": 264.47,
+      "traffic_cost": 1.01,
+      "weight": 267.11
+    },
+    {
+      "source": 17,
+      "target": 38,
+      "distance_km": 134.09,
+      "traffic_cost": 3.0,
+      "weight": 402.27
+    },
+    {
+      "source": 38,
+      "target": 17,
+      "distance_km": 134.09,
+      "traffic_cost": 3.44,
+      "weight": 461.27
+    },
+    {
+      "source": 17,
+      "target": 49,
+      "distance_km": 275.3,
+      "traffic_cost": 2.24,
+      "weight": 616.68
+    },
+    {
+      "source": 49,
+      "target": 17,
+      "distance_km": 275.3,
+      "traffic_cost": 1.14,
+      "weight": 313.85
+    },
+    {
+      "source": 17,
+      "target": 4,
+      "distance_km": 422.92,
+      "traffic_cost": 2.58,
+      "weight": 1091.13
+    },
+    {
+      "source": 4,
+      "target": 17,
+      "distance_km": 422.92,
+      "traffic_cost": 3.36,
+      "weight": 1421.01
+    },
+    {
+      "source": 17,
+      "target": 29,
+      "distance_km": 431.75,
+      "traffic_cost": 1.25,
+      "weight": 539.69
+    },
+    {
+      "source": 29,
+      "target": 17,
+      "distance_km": 431.75,
+      "traffic_cost": 2.22,
+      "weight": 958.49
+    },
+    {
+      "source": 17,
+      "target": 18,
+      "distance_km": 499.99,
+      "traffic_cost": 2.44,
+      "weight": 1219.98
+    },
+    {
+      "source": 18,
+      "target": 17,
+      "distance_km": 499.99,
+      "traffic_cost": 3.4,
+      "weight": 1699.98
+    },
+    {
+      "source": 17,
+      "target": 22,
+      "distance_km": 502.81,
+      "traffic_cost": 3.31,
+      "weight": 1664.3
+    },
+    {
+      "source": 22,
+      "target": 17,
+      "distance_km": 502.81,
+      "traffic_cost": 2.84,
+      "weight": 1427.98
+    },
+    {
+      "source": 18,
+      "target": 35,
+      "distance_km": 128.02,
+      "traffic_cost": 2.72,
+      "weight": 348.21
+    },
+    {
+      "source": 35,
+      "target": 18,
+      "distance_km": 128.02,
+      "traffic_cost": 1.88,
+      "weight": 240.67
+    },
+    {
+      "source": 18,
+      "target": 20,
+      "distance_km": 228.2,
+      "traffic_cost": 2.61,
+      "weight": 595.6
+    },
+    {
+      "source": 20,
+      "target": 18,
+      "distance_km": 228.2,
+      "traffic_cost": 1.81,
+      "weight": 413.04
+    },
+    {
+      "source": 18,
+      "target": 37,
+      "distance_km": 270.94,
+      "traffic_cost": 3.23,
+      "weight": 875.14
+    },
+    {
+      "source": 37,
+      "target": 18,
+      "distance_km": 270.94,
+      "traffic_cost": 2.02,
+      "weight": 547.3
+    },
+    {
+      "source": 18,
+      "target": 19,
+      "distance_km": 290.17,
+      "traffic_cost": 1.47,
+      "weight": 426.55
+    },
+    {
+      "source": 19,
+      "target": 18,
+      "distance_km": 290.17,
+      "traffic_cost": 0.97,
+      "weight": 281.47
+    },
+    {
+      "source": 19,
+      "target": 37,
+      "distance_km": 306.57,
+      "traffic_cost": 2.39,
+      "weight": 732.7
+    },
+    {
+      "source": 37,
+      "target": 19,
+      "distance_km": 306.57,
+      "traffic_cost": 1.42,
+      "weight": 435.33
+    },
+    {
+      "source": 19,
+      "target": 35,
+      "distance_km": 403.51,
+      "traffic_cost": 1.39,
+      "weight": 560.88
+    },
+    {
+      "source": 35,
+      "target": 19,
+      "distance_km": 403.51,
+      "traffic_cost": 0.99,
+      "weight": 399.48
+    },
+    {
+      "source": 20,
+      "target": 21,
+      "distance_km": 142.26,
+      "traffic_cost": 1.42,
+      "weight": 202.01
+    },
+    {
+      "source": 21,
+      "target": 20,
+      "distance_km": 142.26,
+      "traffic_cost": 3.24,
+      "weight": 460.93
+    },
+    {
+      "source": 20,
+      "target": 35,
+      "distance_km": 146.33,
+      "traffic_cost": 3.12,
+      "weight": 456.56
+    },
+    {
+      "source": 35,
+      "target": 20,
+      "distance_km": 146.33,
+      "traffic_cost": 0.99,
+      "weight": 144.87
+    },
+    {
+      "source": 20,
+      "target": 36,
+      "distance_km": 175.87,
+      "traffic_cost": 1.44,
+      "weight": 253.26
+    },
+    {
+      "source": 36,
+      "target": 20,
+      "distance_km": 175.87,
+      "traffic_cost": 2.61,
+      "weight": 459.03
+    },
+    {
+      "source": 21,
+      "target": 36,
+      "distance_km": 202.9,
+      "traffic_cost": 2.26,
+      "weight": 458.56
+    },
+    {
+      "source": 36,
+      "target": 21,
+      "distance_km": 202.9,
+      "traffic_cost": 2.75,
+      "weight": 557.99
+    },
+    {
+      "source": 21,
+      "target": 35,
+      "distance_km": 266.05,
+      "traffic_cost": 3.18,
+      "weight": 846.03
+    },
+    {
+      "source": 35,
+      "target": 21,
+      "distance_km": 266.05,
+      "traffic_cost": 2.36,
+      "weight": 627.87
+    },
+    {
+      "source": 21,
+      "target": 37,
+      "distance_km": 283.21,
+      "traffic_cost": 1.46,
+      "weight": 413.49
+    },
+    {
+      "source": 37,
+      "target": 21,
+      "distance_km": 283.21,
+      "traffic_cost": 2.08,
+      "weight": 589.07
+    },
+    {
+      "source": 22,
+      "target": 38,
+      "distance_km": 384.94,
+      "traffic_cost": 1.31,
+      "weight": 504.27
+    },
+    {
+      "source": 38,
+      "target": 22,
+      "distance_km": 384.94,
+      "traffic_cost": 1.06,
+      "weight": 408.03
+    },
+    {
+      "source": 22,
+      "target": 12,
+      "distance_km": 429.93,
+      "traffic_cost": 1.96,
+      "weight": 842.66
+    },
+    {
+      "source": 12,
+      "target": 22,
+      "distance_km": 429.93,
+      "traffic_cost": 1.94,
+      "weight": 834.07
+    },
+    {
+      "source": 22,
+      "target": 46,
+      "distance_km": 501.29,
+      "traffic_cost": 2.06,
+      "weight": 1032.65
+    },
+    {
+      "source": 46,
+      "target": 22,
+      "distance_km": 501.29,
+      "traffic_cost": 2.77,
+      "weight": 1388.57
+    },
+    {
+      "source": 22,
+      "target": 41,
+      "distance_km": 536.48,
+      "traffic_cost": 2.62,
+      "weight": 1405.58
+    },
+    {
+      "source": 41,
+      "target": 22,
+      "distance_km": 536.48,
+      "traffic_cost": 3.46,
+      "weight": 1856.22
+    },
+    {
+      "source": 23,
+      "target": 43,
+      "distance_km": 338.88,
+      "traffic_cost": 0.96,
+      "weight": 325.33
+    },
+    {
+      "source": 43,
+      "target": 23,
+      "distance_km": 338.88,
+      "traffic_cost": 2.77,
+      "weight": 938.71
+    },
+    {
+      "source": 23,
+      "target": 10,
+      "distance_km": 523.81,
+      "traffic_cost": 2.96,
+      "weight": 1550.47
+    },
+    {
+      "source": 10,
+      "target": 23,
+      "distance_km": 523.81,
+      "traffic_cost": 1.1,
+      "weight": 576.19
+    },
+    {
+      "source": 23,
+      "target": 42,
+      "distance_km": 533.29,
+      "traffic_cost": 1.32,
+      "weight": 703.95
+    },
+    {
+      "source": 42,
+      "target": 23,
+      "distance_km": 533.29,
+      "traffic_cost": 2.25,
+      "weight": 1199.91
+    },
+    {
+      "source": 24,
+      "target": 34,
+      "distance_km": 55.85,
+      "traffic_cost": 1.94,
+      "weight": 108.35
+    },
+    {
+      "source": 34,
+      "target": 24,
+      "distance_km": 55.85,
+      "traffic_cost": 1.55,
+      "weight": 86.57
+    },
+    {
+      "source": 24,
+      "target": 25,
+      "distance_km": 90.01,
+      "traffic_cost": 1.47,
+      "weight": 132.31
+    },
+    {
+      "source": 25,
+      "target": 24,
+      "distance_km": 90.01,
+      "traffic_cost": 3.29,
+      "weight": 296.13
+    },
+    {
+      "source": 24,
+      "target": 33,
+      "distance_km": 128.64,
+      "traffic_cost": 2.0,
+      "weight": 257.27
+    },
+    {
+      "source": 33,
+      "target": 24,
+      "distance_km": 128.64,
+      "traffic_cost": 3.13,
+      "weight": 402.63
+    },
+    {
+      "source": 24,
+      "target": 32,
+      "distance_km": 207.22,
+      "traffic_cost": 2.29,
+      "weight": 474.54
+    },
+    {
+      "source": 32,
+      "target": 24,
+      "distance_km": 207.22,
+      "traffic_cost": 0.94,
+      "weight": 194.79
+    },
+    {
+      "source": 25,
+      "target": 32,
+      "distance_km": 124.13,
+      "traffic_cost": 3.42,
+      "weight": 424.51
+    },
+    {
+      "source": 32,
+      "target": 25,
+      "distance_km": 124.13,
+      "traffic_cost": 3.3,
+      "weight": 409.62
+    },
+    {
+      "source": 25,
+      "target": 34,
+      "distance_km": 127.47,
+      "traffic_cost": 3.09,
+      "weight": 393.87
+    },
+    {
+      "source": 34,
+      "target": 25,
+      "distance_km": 127.47,
+      "traffic_cost": 1.25,
+      "weight": 159.33
+    },
+    {
+      "source": 26,
+      "target": 39,
+      "distance_km": 107.97,
+      "traffic_cost": 2.1,
+      "weight": 226.74
+    },
+    {
+      "source": 39,
+      "target": 26,
+      "distance_km": 107.97,
+      "traffic_cost": 3.13,
+      "weight": 337.96
+    },
+    {
+      "source": 26,
+      "target": 44,
+      "distance_km": 203.19,
+      "traffic_cost": 3.24,
+      "weight": 658.32
+    },
+    {
+      "source": 44,
+      "target": 26,
+      "distance_km": 203.19,
+      "traffic_cost": 1.24,
+      "weight": 251.95
+    },
+    {
+      "source": 28,
+      "target": 29,
+      "distance_km": 162.95,
+      "traffic_cost": 1.52,
+      "weight": 247.68
+    },
+    {
+      "source": 29,
+      "target": 28,
+      "distance_km": 162.95,
+      "traffic_cost": 2.92,
+      "weight": 475.81
+    },
+    {
+      "source": 28,
+      "target": 49,
+      "distance_km": 342.31,
+      "traffic_cost": 2.03,
+      "weight": 694.89
+    },
+    {
+      "source": 49,
+      "target": 28,
+      "distance_km": 342.31,
+      "traffic_cost": 1.94,
+      "weight": 664.08
+    },
+    {
+      "source": 29,
+      "target": 49,
+      "distance_km": 253.47,
+      "traffic_cost": 1.22,
+      "weight": 309.23
+    },
+    {
+      "source": 49,
+      "target": 29,
+      "distance_km": 253.47,
+      "traffic_cost": 1.6,
+      "weight": 405.55
+    },
+    {
+      "source": 29,
+      "target": 2,
+      "distance_km": 273.36,
+      "traffic_cost": 3.42,
+      "weight": 934.88
+    },
+    {
+      "source": 2,
+      "target": 29,
+      "distance_km": 273.36,
+      "traffic_cost": 2.36,
+      "weight": 645.12
+    },
+    {
+      "source": 29,
+      "target": 15,
+      "distance_km": 298.56,
+      "traffic_cost": 2.26,
+      "weight": 674.75
+    },
+    {
+      "source": 15,
+      "target": 29,
+      "distance_km": 298.56,
+      "traffic_cost": 2.82,
+      "weight": 841.95
+    },
+    {
+      "source": 29,
+      "target": 1,
+      "distance_km": 320.63,
+      "traffic_cost": 0.95,
+      "weight": 304.6
+    },
+    {
+      "source": 1,
+      "target": 29,
+      "distance_km": 320.63,
+      "traffic_cost": 2.38,
+      "weight": 763.1
+    },
+    {
+      "source": 30,
+      "target": 48,
+      "distance_km": 162.69,
+      "traffic_cost": 0.95,
+      "weight": 154.55
+    },
+    {
+      "source": 48,
+      "target": 30,
+      "distance_km": 162.69,
+      "traffic_cost": 2.17,
+      "weight": 353.03
+    },
+    {
+      "source": 30,
+      "target": 31,
+      "distance_km": 196.42,
+      "traffic_cost": 3.1,
+      "weight": 608.91
+    },
+    {
+      "source": 31,
+      "target": 30,
+      "distance_km": 196.42,
+      "traffic_cost": 0.99,
+      "weight": 194.46
+    },
+    {
+      "source": 30,
+      "target": 47,
+      "distance_km": 200.4,
+      "traffic_cost": 0.98,
+      "weight": 196.39
+    },
+    {
+      "source": 47,
+      "target": 30,
+      "distance_km": 200.4,
+      "traffic_cost": 3.13,
+      "weight": 627.26
+    },
+    {
+      "source": 30,
+      "target": 6,
+      "distance_km": 284.79,
+      "traffic_cost": 1.89,
+      "weight": 538.25
+    },
+    {
+      "source": 6,
+      "target": 30,
+      "distance_km": 284.79,
+      "traffic_cost": 3.34,
+      "weight": 951.19
+    },
+    {
+      "source": 31,
+      "target": 48,
+      "distance_km": 227.25,
+      "traffic_cost": 2.36,
+      "weight": 536.31
+    },
+    {
+      "source": 48,
+      "target": 31,
+      "distance_km": 227.25,
+      "traffic_cost": 0.91,
+      "weight": 206.8
+    },
+    {
+      "source": 32,
+      "target": 34,
+      "distance_km": 226.25,
+      "traffic_cost": 1.93,
+      "weight": 436.66
+    },
+    {
+      "source": 34,
+      "target": 32,
+      "distance_km": 226.25,
+      "traffic_cost": 2.38,
+      "weight": 538.48
+    },
+    {
+      "source": 33,
+      "target": 34,
+      "distance_km": 120.1,
+      "traffic_cost": 3.32,
+      "weight": 398.73
+    },
+    {
+      "source": 34,
+      "target": 33,
+      "distance_km": 120.1,
+      "traffic_cost": 1.35,
+      "weight": 162.13
+    },
+    {
+      "source": 33,
+      "target": 44,
+      "distance_km": 151.42,
+      "traffic_cost": 2.73,
+      "weight": 413.38
+    },
+    {
+      "source": 44,
+      "target": 33,
+      "distance_km": 151.42,
+      "traffic_cost": 1.44,
+      "weight": 218.05
+    },
+    {
+      "source": 33,
+      "target": 25,
+      "distance_km": 218.05,
+      "traffic_cost": 1.87,
+      "weight": 407.75
+    },
+    {
+      "source": 25,
+      "target": 33,
+      "distance_km": 218.05,
+      "traffic_cost": 2.61,
+      "weight": 569.1
+    },
+    {
+      "source": 34,
+      "target": 44,
+      "distance_km": 241.28,
+      "traffic_cost": 2.03,
+      "weight": 489.8
+    },
+    {
+      "source": 44,
+      "target": 34,
+      "distance_km": 241.28,
+      "traffic_cost": 3.31,
+      "weight": 798.65
+    },
+    {
+      "source": 36,
+      "target": 37,
+      "distance_km": 115.55,
+      "traffic_cost": 2.04,
+      "weight": 235.71
+    },
+    {
+      "source": 37,
+      "target": 36,
+      "distance_km": 115.55,
+      "traffic_cost": 3.5,
+      "weight": 404.41
+    },
+    {
+      "source": 37,
+      "target": 20,
+      "distance_km": 192.61,
+      "traffic_cost": 1.0,
+      "weight": 192.61
+    },
+    {
+      "source": 20,
+      "target": 37,
+      "distance_km": 192.61,
+      "traffic_cost": 1.38,
+      "weight": 265.8
+    },
+    {
+      "source": 38,
+      "target": 4,
+      "distance_km": 357.21,
+      "traffic_cost": 1.16,
+      "weight": 414.36
+    },
+    {
+      "source": 4,
+      "target": 38,
+      "distance_km": 357.21,
+      "traffic_cost": 1.74,
+      "weight": 621.54
+    },
+    {
+      "source": 38,
+      "target": 49,
+      "distance_km": 391.89,
+      "traffic_cost": 0.99,
+      "weight": 387.98
+    },
+    {
+      "source": 49,
+      "target": 38,
+      "distance_km": 391.89,
+      "traffic_cost": 1.46,
+      "weight": 572.17
+    },
+    {
+      "source": 38,
+      "target": 12,
+      "distance_km": 422.69,
+      "traffic_cost": 1.57,
+      "weight": 663.62
+    },
+    {
+      "source": 12,
+      "target": 38,
+      "distance_km": 422.69,
+      "traffic_cost": 1.98,
+      "weight": 836.92
+    },
+    {
+      "source": 39,
+      "target": 5,
+      "distance_km": 296.24,
+      "traffic_cost": 2.45,
+      "weight": 725.79
+    },
+    {
+      "source": 5,
+      "target": 39,
+      "distance_km": 296.24,
+      "traffic_cost": 3.47,
+      "weight": 1027.96
+    },
+    {
+      "source": 40,
+      "target": 46,
+      "distance_km": 252.79,
+      "traffic_cost": 2.6,
+      "weight": 657.25
+    },
+    {
+      "source": 46,
+      "target": 40,
+      "distance_km": 252.79,
+      "traffic_cost": 2.3,
+      "weight": 581.42
+    },
+    {
+      "source": 41,
+      "target": 45,
+      "distance_km": 151.22,
+      "traffic_cost": 3.34,
+      "weight": 505.06
+    },
+    {
+      "source": 45,
+      "target": 41,
+      "distance_km": 151.22,
+      "traffic_cost": 1.16,
+      "weight": 175.41
+    },
+    {
+      "source": 42,
+      "target": 45,
+      "distance_km": 138.52,
+      "traffic_cost": 3.2,
+      "weight": 443.27
+    },
+    {
+      "source": 45,
+      "target": 42,
+      "distance_km": 138.52,
+      "traffic_cost": 2.8,
+      "weight": 387.87
+    },
+    {
+      "source": 43,
+      "target": 42,
+      "distance_km": 372.87,
+      "traffic_cost": 1.54,
+      "weight": 574.22
+    },
+    {
+      "source": 42,
+      "target": 43,
+      "distance_km": 372.87,
+      "traffic_cost": 2.43,
+      "weight": 906.08
+    },
+    {
+      "source": 43,
+      "target": 10,
+      "distance_km": 461.97,
+      "traffic_cost": 2.74,
+      "weight": 1265.8
+    },
+    {
+      "source": 10,
+      "target": 43,
+      "distance_km": 461.97,
+      "traffic_cost": 1.35,
+      "weight": 623.66
+    },
+    {
+      "source": 44,
+      "target": 24,
+      "distance_km": 214.02,
+      "traffic_cost": 2.16,
+      "weight": 462.28
+    },
+    {
+      "source": 24,
+      "target": 44,
+      "distance_km": 214.02,
+      "traffic_cost": 1.48,
+      "weight": 316.75
+    },
+    {
+      "source": 46,
+      "target": 41,
+      "distance_km": 280.06,
+      "traffic_cost": 2.51,
+      "weight": 702.94
+    },
+    {
+      "source": 41,
+      "target": 46,
+      "distance_km": 280.06,
+      "traffic_cost": 3.04,
+      "weight": 851.37
+    },
+    {
+      "source": 47,
+      "target": 48,
+      "distance_km": 218.7,
+      "traffic_cost": 0.81,
+      "weight": 177.15
+    },
+    {
+      "source": 48,
+      "target": 47,
+      "distance_km": 218.7,
+      "traffic_cost": 2.88,
+      "weight": 629.85
+    },
+    {
+      "source": 48,
+      "target": 26,
+      "distance_km": 343.88,
+      "traffic_cost": 1.24,
+      "weight": 426.41
+    },
+    {
+      "source": 26,
+      "target": 48,
+      "distance_km": 343.88,
+      "traffic_cost": 1.99,
+      "weight": 684.31
+    },
+    {
+      "source": 49,
+      "target": 3,
+      "distance_km": 236.84,
+      "traffic_cost": 2.31,
+      "weight": 547.09
+    },
+    {
+      "source": 3,
+      "target": 49,
+      "distance_km": 236.84,
+      "traffic_cost": 1.1,
+      "weight": 260.52
+    },
+    {
+      "source": 49,
+      "target": 2,
+      "distance_km": 356.29,
+      "traffic_cost": 3.35,
+      "weight": 1193.56
+    },
+    {
+      "source": 2,
+      "target": 49,
+      "distance_km": 356.29,
+      "traffic_cost": 2.67,
+      "weight": 951.29
+    },
+    {
+      "source": 9,
+      "target": 34,
+      "distance_km": 990.86,
+      "traffic_cost": 0.9,
+      "weight": 891.77
+    },
+    {
+      "source": 23,
+      "target": 37,
+      "distance_km": 2188.12,
+      "traffic_cost": 2.29,
+      "weight": 5010.8
+    },
+    {
+      "source": 2,
+      "target": 19,
+      "distance_km": 1033.1,
+      "traffic_cost": 1.78,
+      "weight": 1838.92
+    },
+    {
+      "source": 2,
+      "target": 22,
+      "distance_km": 1101.88,
+      "traffic_cost": 1.37,
+      "weight": 1509.57
+    },
+    {
+      "source": 15,
+      "target": 42,
+      "distance_km": 1511.31,
+      "traffic_cost": 1.08,
+      "weight": 1632.22
+    },
+    {
+      "source": 49,
+      "target": 35,
+      "distance_km": 601.63,
+      "traffic_cost": 3.19,
+      "weight": 1919.2
+    },
+    {
+      "source": 47,
+      "target": 9,
+      "distance_km": 1203.73,
+      "traffic_cost": 3.3,
+      "weight": 3972.32
+    },
+    {
+      "source": 15,
+      "target": 10,
+      "distance_km": 1609.68,
+      "traffic_cost": 3.44,
+      "weight": 5537.29
+    },
+    {
+      "source": 11,
+      "target": 26,
+      "distance_km": 1103.18,
+      "traffic_cost": 0.87,
+      "weight": 959.77
+    },
+    {
+      "source": 47,
+      "target": 21,
+      "distance_km": 2035.3,
+      "traffic_cost": 2.91,
+      "weight": 5922.72
+    },
+    {
+      "source": 26,
+      "target": 42,
+      "distance_km": 1019.09,
+      "traffic_cost": 3.13,
+      "weight": 3189.74
+    },
+    {
+      "source": 15,
+      "target": 17,
+      "distance_km": 727.55,
+      "traffic_cost": 1.23,
+      "weight": 894.88
+    },
+    {
+      "source": 44,
+      "target": 6,
+      "distance_km": 297.68,
+      "traffic_cost": 1.83,
+      "weight": 544.76
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Supply Chain Route Optimizer</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: 'Segoe UI', Arial, sans-serif; background: #0f1620; color: #e8edf3; }
+  #app { display: flex; height: 100vh; }
+  #sidebar {
+    width: 340px; padding: 20px; background: #141d29; overflow-y: auto;
+    border-right: 1px solid #223047; flex-shrink: 0;
+  }
+  #map { flex: 1; }
+  h1 { font-size: 18px; margin: 0 0 4px; color: #fff; }
+  .subtitle { font-size: 12px; color: #7a8aa3; margin-bottom: 20px; }
+  label { display: block; font-size: 12px; color: #9fb0c8; margin: 14px 0 4px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.03em; }
+  select, button, input {
+    width: 100%; padding: 8px 10px; border-radius: 6px; border: 1px solid #2c3b52;
+    background: #1c2635; color: #e8edf3; font-size: 13px;
+  }
+  button {
+    margin-top: 14px; background: #2f6fed; border: none; cursor: pointer; font-weight: 600;
+    padding: 10px; transition: background 0.15s;
+  }
+  button:hover { background: #3f7dfa; }
+  button.danger { background: #e5533d; }
+  button.danger:hover { background: #f0654f; }
+  button.ghost { background: transparent; border: 1px solid #2c3b52; color: #9fb0c8; }
+  #result { margin-top: 18px; padding: 12px; background: #1c2635; border-radius: 8px; font-size: 13px; display: none; }
+  #result.show { display: block; }
+  #result .stat { display: flex; justify-content: space-between; padding: 4px 0; border-bottom: 1px solid #263349; }
+  #result .stat:last-child { border-bottom: none; }
+  #result .path-list { margin-top: 8px; font-size: 12px; color: #c3d0e0; line-height: 1.6; }
+  .bottleneck-tag { color: #ff8a65; font-weight: 700; }
+  #status { font-size: 12px; color: #7a8aa3; margin-top: 10px; }
+  .legend { display: flex; gap: 14px; margin-top: 16px; font-size: 11px; color: #9fb0c8; }
+  .legend span { display: flex; align-items: center; gap: 5px; }
+  .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+  hr { border: none; border-top: 1px solid #223047; margin: 18px 0; }
+</style>
+</head>
+<body>
+<div id="app">
+  <div id="sidebar">
+    <h1>Supply Chain Route Optimizer</h1>
+    <div class="subtitle">Dijkstra's algorithm over a 50-node logistics network</div>
+
+    <label>Source (Manufacturing Plant / Hub)</label>
+    <select id="source"></select>
+
+    <label>Target</label>
+    <select id="target"></select>
+
+    <button id="findRoute">Find Optimal Route</button>
+
+    <div class="legend">
+      <span><span class="dot" style="background:#4fc3f7"></span>Plant</span>
+      <span><span class="dot" style="background:#66bb6a"></span>Distribution Center</span>
+      <span><span class="dot" style="background:#ff8a65"></span>Bottleneck</span>
+    </div>
+
+    <div id="result"></div>
+
+    <hr>
+    <label>Simulate a Bottleneck</label>
+    <div class="subtitle" style="margin-bottom:8px;">Spike traffic cost on the current path's first hop, then re-route live.</div>
+    <button id="simulateBottleneck" class="danger">Trigger Bottleneck & Re-route</button>
+    <button id="resetGraph" class="ghost">Reset Bottleneck</button>
+
+    <div id="status"></div>
+  </div>
+  <div id="map"></div>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+const API = "http://localhost:5000";
+let map, nodeLayer = {}, edgeLayer = null, pathLayer = null;
+let nodes = [], currentRoute = null;
+
+async function init() {
+  map = L.map('map', { zoomControl: true }).setView([22.5, 79], 5);
+  L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
+    attribution: '&copy; OpenStreetMap &copy; CARTO', maxZoom: 12
+  }).addTo(map);
+
+  const [nodesRes, edgesRes] = await Promise.all([
+    fetch(`${API}/nodes`).then(r => r.json()),
+    fetch(`${API}/edges`).then(r => r.json())
+  ]);
+  nodes = nodesRes;
+
+  drawEdges(edgesRes);
+  drawNodes(nodes);
+  populateSelects(nodes);
+
+  document.getElementById('findRoute').onclick = findRoute;
+  document.getElementById('simulateBottleneck').onclick = simulateBottleneck;
+  document.getElementById('resetGraph').onclick = resetGraph;
+}
+
+function drawEdges(edges) {
+  edgeLayer = L.layerGroup().addTo(map);
+  edges.forEach(e => {
+    const a = nodes.find(n => n.id === e.source);
+    const b = nodes.find(n => n.id === e.target);
+    if (!a || !b) return;
+    L.polyline([[a.lat, a.lon], [b.lat, b.lon]], {
+      color: '#2c3b52', weight: 1, opacity: 0.5
+    }).addTo(edgeLayer);
+  });
+}
+
+function drawNodes(nodeList) {
+  nodeList.forEach(n => {
+    const color = n.type === 'plant' ? '#4fc3f7' : '#66bb6a';
+    const marker = L.circleMarker([n.lat, n.lon], {
+      radius: 6, color: color, fillColor: color, fillOpacity: 0.9, weight: 1
+    }).addTo(map).bindTooltip(`${n.name} (${n.type})`, { direction: 'top' });
+    nodeLayer[n.id] = marker;
+  });
+}
+
+function populateSelects(nodeList) {
+  const sourceSel = document.getElementById('source');
+  const targetSel = document.getElementById('target');
+  nodeList.forEach(n => {
+    const opt1 = new Option(`${n.name} (${n.type})`, n.id);
+    const opt2 = new Option(`${n.name} (${n.type})`, n.id);
+    sourceSel.add(opt1);
+    targetSel.add(opt2);
+  });
+  targetSel.selectedIndex = Math.min(27, nodeList.length - 1);
+}
+
+async function findRoute() {
+  const source = document.getElementById('source').value;
+  const target = document.getElementById('target').value;
+  if (source === target) {
+    setStatus("Source and target must differ.");
+    return;
+  }
+  setStatus("Computing shortest path...");
+  const res = await fetch(`${API}/route?source=${source}&target=${target}`);
+  const data = await res.json();
+  if (data.error) { setStatus(data.error); return; }
+  currentRoute = data;
+  renderRoute(data);
+  setStatus("Route computed.");
+}
+
+async function simulateBottleneck() {
+  if (!currentRoute || currentRoute.hops.length === 0) {
+    setStatus("Find a route first.");
+    return;
+  }
+  const hop = currentRoute.hops[0];
+  setStatus(`Spiking cost on ${nodeName(hop.source)} -> ${nodeName(hop.target)}...`);
+
+  const source = document.getElementById('source').value;
+  const target = document.getElementById('target').value;
+
+  const res = await fetch(`${API}/reroute`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      source: parseInt(source), target: parseInt(target),
+      bottleneck_edge: { source: hop.source, target: hop.target },
+      multiplier: 8.0
+    })
+  });
+  const data = await res.json();
+  if (data.error) { setStatus(data.error); return; }
+  currentRoute = data;
+  renderRoute(data);
+  setStatus(`Bottleneck triggered — route re-optimized around ${data.bottlenecks.length} congested edge(s).`);
+}
+
+async function resetGraph() {
+  if (!currentRoute) return;
+  for (const hop of currentRoute.hops) {
+    if (hop.bottleneck) {
+      await fetch(`${API}/reset-edge`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ source: hop.source, target: hop.target })
+      });
+    }
+  }
+  setStatus("Bottlenecks cleared. Re-run route to see original path.");
+}
+
+function nodeName(id) {
+  const n = nodes.find(x => x.id === id);
+  return n ? n.name : id;
+}
+
+function renderRoute(data) {
+  if (pathLayer) map.removeLayer(pathLayer);
+  pathLayer = L.layerGroup().addTo(map);
+
+  const latlngs = data.path.map(id => {
+    const n = nodes.find(x => x.id === id);
+    return [n.lat, n.lon];
+  });
+
+  L.polyline(latlngs, { color: '#2f6fed', weight: 4, opacity: 0.9 }).addTo(pathLayer);
+
+  data.hops.forEach(hop => {
+    if (hop.bottleneck) {
+      const a = nodes.find(n => n.id === hop.source);
+      const b = nodes.find(n => n.id === hop.target);
+      L.polyline([[a.lat, a.lon], [b.lat, b.lon]], {
+        color: '#ff8a65', weight: 5, opacity: 1, dashArray: '6 6'
+      }).addTo(pathLayer);
+    }
+  });
+
+  map.fitBounds(latlngs, { padding: [40, 40] });
+
+  const resultDiv = document.getElementById('result');
+  resultDiv.classList.add('show');
+  resultDiv.innerHTML = `
+    <div class="stat"><span>Total Cost</span><span>${data.total_cost.toFixed(2)}</span></div>
+    <div class="stat"><span>Total Distance</span><span>${data.total_distance_km} km</span></div>
+    <div class="stat"><span>Hops</span><span>${data.hops.length}</span></div>
+    <div class="stat"><span>Bottlenecks</span><span class="${data.bottlenecks.length ? 'bottleneck-tag' : ''}">${data.bottlenecks.length}</span></div>
+    <div class="path-list">${data.path_names.join(' &rarr; ')}</div>
+  `;
+}
+
+function setStatus(msg) {
+  document.getElementById('status').textContent = msg;
+}
+
+init();
+</script>
+</body>
+</html>
